@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educação Interativa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f8ff;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+        }
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            display: inline-block;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+        main {
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        .quiz {
+            background-color: #e7f3fe;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        button {
+            margin-top: 10px;
+            padding: 10px 15px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        .resultado {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Aprendendo de Forma Divertida!</h1>
+    </header>
+
+    <nav>
+        <a href="#conteudo">Conteúdo</a>
+        <a href="#quiz">Quiz</a>
+    </nav>
+
+    <main>
+        <section id="conteudo">
+            <h2>Conteúdo Educativo</h2>
+            <p>Bem-vindo ao nosso site educativo! Aqui você pode aprender sobre diversos assuntos de forma interativa e divertida.</p>
+            <ul>
+                <li><strong>Ciência:</strong> Descubra o mundo fascinante da biologia, química e física.</li>
+                <li><strong>Matemática:</strong> Aprenda conceitos importantes de álgebra, geometria e cálculo.</li>
+                <li><strong>História:</strong> Explore eventos e personalidades que moldaram nosso mundo.</li>
+            </ul>
+        </section>
+
+        <section id="quiz" class="quiz">
+            <h2>Quiz Rápido</h2>
+            <p>Qual é a capital do nosso Brasil?</p>
+            <input type="text" id="resposta" placeholder="Digite sua resposta">
+            <button onclick="verificarResposta()">Enviar</button>
+            <div class="resultado" id="resultado"></div>
+        </section>
+    </main>
+
+    <script>
+        function verificarResposta() {
+            const resposta = document.getElementById('resposta').value.trim().toLowerCase();
+            const resultado = document.getElementById('resultado');
+            if (resposta === 'brasilia') {
+                resultado.textContent = 'Correto! 🎉';
+                resultado.style.color = 'green';
+            } else {
+                resultado.textContent = 'BURRO!.';
+                resultado.style.color = 'red';
+            }
+        }
+    </script>
+</body>
+</html>
